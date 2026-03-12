@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeBe Digital – Moderní weby pro české firmy</title>
+  <meta name="description"
+    content="DeBe Digital navrhuje a realizuje moderní webové stránky. Podívejte se na naše projekty – Cai Shen, Lanka's Asian Cuisine, Pivní Jistota." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Scroll progress bar -->
+  <div id="progress-bar"></div>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-de">De</span><span class="logo-be">Be</span><span class="logo-rest"> Digital</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-a">O nás</a></li>
+        <li><a href="#services" class="nav-a">Služby</a></li>
+        <li><a href="#portfolio" class="nav-a">Portfolio</a></li>
+        <li><a href="#contact" class="nav-a">Kontakt</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Nezávazná konzultace</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about" class="mobile-a">O nás</a>
+      <a href="#services" class="mobile-a">Služby</a>
+      <a href="#portfolio" class="mobile-a">Portfolio</a>
+      <a href="#contact" class="mobile-a">Kontakt</a>
+      <a href="#contact" class="mobile-cta">Nezávazná konzultace</a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero" class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        Navrhujeme · Realizujeme · Rosteme
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-label">Weby, které</span><br />
+        <span class="typed-wrap" id="typedEl"></span>
+      </h1>
+
+      <p class="hero-sub">
+        DeBe Digital tvoří moderní webové stránky pro restaurace, bary a lokální firmy.
+        Méně šumu, více výsledků.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#portfolio" class="btn btn-accent">
+          Naše projekty
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Promluvme si</a>
+      </div>
+
+
+    </div>
+
+    <div class="hero-scroll-cue">
+      <div class="scroll-mouse"><span></span></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <!-- duplicated for seamless loop -->
+      <div class="marquee-item"><span></span>Webdesign</div>
+      <div class="marquee-item"><span></span>SEO Optimalizace</div>
+      <div class="marquee-item"><span></span>Copywriting</div>
+      <div class="marquee-item"><span></span>Responzivní design</div>
+      <div class="marquee-item"><span></span>Rychlé dodání</div>
+      <div class="marquee-item"><span></span>Lokální podniky</div>
+      <div class="marquee-item"><span></span>Restaurace & Bary</div>
+      <div class="marquee-item"><span></span>Webdesign</div>
+      <div class="marquee-item"><span></span>SEO Optimalizace</div>
+      <div class="marquee-item"><span></span>Copywriting</div>
+      <div class="marquee-item"><span></span>Responzivní design</div>
+      <div class="marquee-item"><span></span>Rychlé dodání</div>
+      <div class="marquee-item"><span></span>Lokální podniky</div>
+      <div class="marquee-item"><span></span>Restaurace & Bary</div>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" data-anim="fade-left">
+          <div class="about-big-num">03</div>
+          <div class="about-quote">
+            <div class="about-quote-line"></div>
+            <p>
+              „Malé firmy si zaslouží skvělé weby.
+              Neztrácíme se v byrokratickém chaosu – jsme rychlí,
+              přímí a výsledky mluví za nás."
+            </p>
+          </div>
+        </div>
+        <div class="about-text" data-anim="fade-right">
+          <div class="tag-pill">O nás</div>
+          <h2 class="section-title">Jsme parta, která to dělá <span class="ac">pořádně</span></h2>
+          <p class="section-sub">
+            DeBe Digital vzniklo z jednoduché myšlenky.
+            Specializujeme se na restaurace, bary a lokální podniky –
+            víme, co zákazníci hledají, a víme, jak je přesvědčit.
+          </p>
+          <div class="feat-list">
+            <div class="feat-item" data-anim="fade-up" data-delay="1">
+              <div class="feat-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 8v4l3 3" />
+                </svg>
+              </div>
+              <div>
+                <h4>Rychlá realizace</h4>
+                <p>Web máte hotový za týdny, ne měsíce.</p>
+              </div>
+            </div>
+            <div class="feat-item" data-anim="fade-up" data-delay="2">
+              <div class="feat-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="22 6 9 17 4 12" />
+                </svg>
+              </div>
+              <div>
+                <h4>Bez kompromisů</h4>
+                <p>Mobilní verze, rychlost, SEO – vše v ceně.</p>
+              </div>
+            </div>
+            <div class="feat-item" data-anim="fade-up" data-delay="3">
+              <div class="feat-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div>
+                <h4>Lidský přístup</h4>
+                <p>Komunikujeme normálně, bez IT žargonu.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section id="services" class="services section">
+    <div class="container">
+      <div class="centered" data-anim="fade-up">
+        <div class="tag-pill">Služby</div>
+        <h2 class="section-title">Vše, co váš web potřebuje</h2>
+        <p class="section-sub">Od prvního nápadu po spuštění a dál – staráme se o celý proces.</p>
+      </div>
+      <div class="services-list">
+        <div class="svc-card" data-anim="fade-up" data-delay="1">
+          <div class="svc-num">01</div>
+          <div class="svc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg>
+          </div>
+          <h3>Webdesign & vývoj</h3>
+          <p>Unikátní design šitý na míru vaší značce. Čistý kód, který Google miluje a zákazníci si zapamatují.</p>
+          <div class="svc-tags">
+            <span class="svc-tag">HTML / CSS / JS</span>
+            <span class="svc-tag">Responsivní</span>
+            <span class="svc-tag">Animace</span>
+          </div>
+        </div>
+        <div class="svc-card" data-anim="fade-up" data-delay="2">
+          <div class="svc-num">02</div>
+          <div class="svc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </div>
+          <h3>SEO optimalizace</h3>
+          <p>Budete vidět tam, kde zákazníci hledají. Lokální SEO pro restaurace a podniky je naše specialita.</p>
+          <div class="svc-tags">
+            <span class="svc-tag">Google My Business</span>
+            <span class="svc-tag">Lokální SEO</span>
+            <span class="svc-tag">Technické SEO</span>
+          </div>
+        </div>
+        <div class="svc-card" data-anim="fade-up" data-delay="3">
+          <div class="svc-num">03</div>
+          <div class="svc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 20h9" />
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+            </svg>
+          </div>
+          <h3>Copywriting & obsah</h3>
+          <p>Texty, které prodávají. Pišeme česky, přirozeně – oslovíme zákazníky i vyhledávače zároveň.</p>
+          <div class="svc-tags">
+            <span class="svc-tag">Prodejní texty</span>
+            <span class="svc-tag">Menu & Služby</span>
+            <span class="svc-tag">O nás</span>
+          </div>
+        </div>
+        <div class="svc-card" data-anim="fade-up" data-delay="4">
+          <div class="svc-num">04</div>
+          <div class="svc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.55 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.46 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.06 6.06l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </div>
+          <h3>Správa & podpora</h3>
+          <p>Aktualizace obsahu, bezpečnost, nová sekce – jsme tu pro vás i po spuštění webu.</p>
+          <div class="svc-tags">
+            <span class="svc-tag">Aktualizace</span>
+            <span class="svc-tag">Technická podpora</span>
+            <span class="svc-tag">Hosting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO ── -->
+  <section id="portfolio" class="portfolio section">
+    <div class="container">
+      <div class="portfolio-header">
+        <div data-anim="fade-up">
+          <div class="tag-pill">Portfolio</div>
+          <h2 class="section-title">Projekty, na které jsme hrdí</h2>
+          <p class="section-sub">Tři různé podniky, jeden společný cíl – skvělý web.</p>
+        </div>
+        <div class="proj-count" data-anim="fade-up" data-delay="2">03 / 03 projektů</div>
+      </div>
+
+      <div class="proj-list">
+
+        <!-- 1 -->
+        <a class="proj-item" href="https://jircho.github.io/cai-shen-restaurant/" target="_blank" rel="noopener"
+          data-anim="fade-up" data-delay="1">
+          <div class="proj-thumb">
+            <img src="assets/cai-shen-preview.jpg" alt="Cai Shen web"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="proj-thumb-fallback ptf-caishen" style="display:none">
+              <div class="ptf-chinese">蔡</div>
+              <div class="ptf-name">Cai Shen</div>
+            </div>
+          </div>
+          <div class="proj-info">
+            <div class="proj-cats">
+              <span class="proj-cat">Restaurace</span>
+              <span class="proj-cat">Praha 6</span>
+              <span class="proj-cat">Čínská kuchyně</span>
+            </div>
+            <h3 class="proj-title">Cai Shen – Čínská restaurace</h3>
+            <p class="proj-desc">Online menu, recenze a lokální SEO na jedné stránce. Zákazníky přesvědčí ještě před
+              příchodem.</p>
+          </div>
+          <div class="proj-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </a>
+
+        <!-- 2 -->
+        <a class="proj-item" href="https://jircho.github.io/lankas-asian/" target="_blank" rel="noopener"
+          data-anim="fade-up" data-delay="2">
+          <div class="proj-thumb">
+            <img src="assets/lankas-preview.jpg" alt="Lanka's Asian web"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="proj-thumb-fallback ptf-lankas" style="display:none">
+              <div class="ptf-emoji">🍜</div>
+              <div class="ptf-name">Lanka's Asian</div>
+            </div>
+          </div>
+          <div class="proj-info">
+            <div class="proj-cats">
+              <span class="proj-cat">Restaurace</span>
+              <span class="proj-cat">Rakovník</span>
+              <span class="proj-cat">Asijská kuchyně</span>
+            </div>
+            <h3 class="proj-title">Lanka's Asian Cuisine</h3>
+            <p class="proj-desc">Svěží design pro restauraci přímo na Husově náměstí. Přehledné menu, speciality a
+              objednávky s sebou.</p>
+          </div>
+          <div class="proj-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </a>
+
+        <!-- 3 -->
+        <a class="proj-item" href="https://jircho.github.io/pivni-jistota/" target="_blank" rel="noopener"
+          data-anim="fade-up" data-delay="3">
+          <div class="proj-thumb">
+            <img src="assets/pivni-preview.jpg" alt="Pivní Jistota web"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="proj-thumb-fallback ptf-pivni" style="display:none">
+              <div class="ptf-emoji">🍺</div>
+              <div class="ptf-name">Pivní Jistota</div>
+            </div>
+          </div>
+          <div class="proj-info">
+            <div class="proj-cats">
+              <span class="proj-cat">Bar</span>
+              <span class="proj-cat">Praha 6</span>
+              <span class="proj-cat">Řemeslné pivo</span>
+            </div>
+            <h3 class="proj-title">Pivní Jistota</h3>
+            <p class="proj-desc">Dynamický web pro legendární pivní bar. Rotující tap list, jídlo a informace o
+              soukromých akcích.</p>
+          </div>
+          <div class="proj-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROCESS ── -->
+  <section id="process" class="process section">
+    <div class="container">
+      <div class="centered" data-anim="fade-up">
+        <div class="tag-pill">Jak to děláme</div>
+        <h2 class="section-title">Čtyři kroky k webu, který funguje</h2>
+      </div>
+      <div class="process-grid">
+        <div class="proc-step" data-anim="fade-up" data-delay="1">
+          <div class="proc-n">01</div>
+          <h3>Poznáme vás</h3>
+          <p>Zavoláme si nebo se sejdeme. Chceme pochopit váš byznys, zákazníky a cíle.</p>
+        </div>
+        <div class="proc-step" data-anim="fade-up" data-delay="2">
+          <div class="proc-n">02</div>
+          <h3>Navrhneme</h3>
+          <p>Připravíme design, který odráží vaši značku. Nic nevznikne bez vašeho schválení.</p>
+        </div>
+        <div class="proc-step" data-anim="fade-up" data-delay="3">
+          <div class="proc-n">03</div>
+          <h3>Realizujeme</h3>
+          <p>Kódujeme rychle a pečlivě. Výsledek bude rychlý, bezpečný a skvělý na každém zařízení.</p>
+        </div>
+        <div class="proc-step" data-anim="fade-up" data-delay="4">
+          <div class="proc-n">04</div>
+          <h3>Spustíme & podpoříme</h3>
+          <p>Spustíme a zůstaneme k dispozici. Aktualizace, opravy, nový obsah – jsme tu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="contact-grid">
+        <div data-anim="fade-left">
+          <div class="tag-pill">Kontakt</div>
+          <h2 class="section-title">Začněme spolupráci <span class="ac">ještě dnes</span></h2>
+          <p class="section-sub">
+            Máte nápad na web? Chcete modernizovat ten stávající? Napište nám – bez závazků, bez složitostí.
+          </p>
+          <div class="contact-detail">
+            <div class="cd-item">
+              <div class="cd-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <div class="cd-lbl">E-mail</div>
+                <a href="mailto:info@debedigital.cz" class="cd-val">info@debedigital.cz</a>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.55 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.46 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.06 6.06l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <div class="cd-lbl">Telefon</div>
+                <span class="cd-val">Doplňte váš kontakt</span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <div class="cd-lbl">Místo</div>
+                <span class="cd-val">Praha, Česká republika</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-anim="fade-right">
+          <form class="cf-form" id="contactForm">
+            <div class="fg">
+              <label for="name">Jméno</label>
+              <input type="text" id="name" name="name" placeholder="Jan Novák" required />
+            </div>
+            <div class="fg">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="jan@firma.cz" required />
+            </div>
+            <div class="fg">
+              <label for="biz">Typ podnikání</label>
+              <input type="text" id="biz" name="biz" placeholder="Restaurace, bar, obchod…" />
+            </div>
+            <div class="fg">
+              <label for="msg">Zpráva</label>
+              <textarea id="msg" name="msg" rows="4" placeholder="Popište nám projekt nebo otázku…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent btn-full" id="submitBtn">
+              <span>Odeslat zprávu</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+            <div class="form-ok" id="formOk">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Zpráva odeslána! Ozveme se do 24 hodin.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="logo">
+            <span class="logo-de">De</span><span class="logo-be">Be</span><span class="logo-rest"> Digital</span>
+          </a>
+          <p>Navrhujeme a realizujeme moderní weby, které pomáhají českým podnikům růst.</p>
+        </div>
+        <div class="f-col">
+          <h5>Navigace</h5>
+          <a href="#about">O nás</a>
+          <a href="#services">Služby</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Kontakt</a>
+        </div>
+        <div class="f-col">
+          <h5>Projekty</h5>
+          <a href="https://jircho.github.io/cai-shen-restaurant/" target="_blank" rel="noopener">Cai Shen</a>
+          <a href="https://jircho.github.io/lankas-asian/" target="_blank" rel="noopener">Lanka's Asian</a>
+          <a href="https://jircho.github.io/pivni-jistota/" target="_blank" rel="noopener">Pivní Jistota</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 DeBe Digital. Všechna práva vyhrazena.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
